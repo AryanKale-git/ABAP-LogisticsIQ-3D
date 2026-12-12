@@ -87,5 +87,10 @@
   "author": {
     "name": "Aryan Kale",
     "url": "https://github.com/AryanKale-git"
+  },
+  "overrides": {
+    "@abaplint/runtime": {
+      "temporal-polyfill": "0.2.5"
+    }
   }
 }
