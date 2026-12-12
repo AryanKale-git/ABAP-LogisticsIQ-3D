@@ -1,0 +1,85 @@
+{
+  "note": "Simplified illustrative segregation matrix. Not a substitute for ADR / IMDG / national rules.",
+  "classes": [
+    "1",
+    "2.1",
+    "2.2",
+    "2.3",
+    "3",
+    "4.1",
+    "4.2",
+    "4.3",
+    "5.1",
+    "5.2",
+    "6.1",
+    "8",
+    "9"
+  ],
+  "rules": [
+    {
+      "a": "1",
+      "b": "*",
+      "minSeparationM": null,
+      "reason": "Explosives travel alone"
+    },
+    {
+      "a": "3",
+      "b": "5.1",
+      "minSeparationM": 3,
+      "reason": "Flammable liquids apart from oxidisers"
+    },
+    {
+      "a": "3",
+      "b": "5.2",
+      "minSeparationM": null,
+      "reason": "Flammable liquids never with organic peroxides"
+    },
+    {
+      "a": "2.1",
+      "b": "5.1",
+      "minSeparationM": 3,
+      "reason": "Flammable gas apart from oxidisers"
+    },
+    {
+      "a": "2.1",
+      "b": "2.2",
+      "minSeparationM": 1,
+      "reason": "Flammable gas away from oxygen"
+    },
+    {
+      "a": "2.2",
+      "b": "3",
+      "minSeparationM": 1,
+      "reason": "Oxygen cylinders away from flammable liquids"
+    },
+    {
+      "a": "4.2",
+      "b": "5.1",
+      "minSeparationM": 3,
+      "reason": "Spontaneously combustible apart from oxidisers"
+    },
+    {
+      "a": "4.3",
+      "b": "8",
+      "minSeparationM": 1,
+      "reason": "Water-reactive apart from corrosives"
+    },
+    {
+      "a": "6.1",
+      "b": "*FOOD",
+      "minSeparationM": null,
+      "reason": "Toxic substances never with foodstuffs"
+    },
+    {
+      "a": "8",
+      "b": "5.1",
+      "minSeparationM": 1,
+      "reason": "Corrosives away from oxidisers"
+    }
+  ],
+  "uprightClasses": [
+    "2.1",
+    "2.2",
+    "2.3"
+  ]
+}

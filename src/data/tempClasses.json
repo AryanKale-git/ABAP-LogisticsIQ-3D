@@ -1,0 +1,102 @@
+{
+  "note": "Seed values; verify against product labels, USP/WHO/GDP guidance and national transfusion guidelines.",
+  "classes": [
+    {
+      "id": "AMBIENT",
+      "label": "Ambient",
+      "minC": 5,
+      "maxC": 35,
+      "typicalGoods": "FMCG, general cargo, hardware",
+      "colorHex": "#94a3b8"
+    },
+    {
+      "id": "CRT",
+      "label": "Controlled room temp (CRT)",
+      "minC": 20,
+      "maxC": 25,
+      "excursionMinC": 15,
+      "excursionMaxC": 30,
+      "typicalGoods": "Many tablets and capsules",
+      "colorHex": "#a78bfa"
+    },
+    {
+      "id": "COOL",
+      "label": "Cool",
+      "minC": 8,
+      "maxC": 15,
+      "typicalGoods": "Some medicines, produce",
+      "colorHex": "#38bdf8"
+    },
+    {
+      "id": "REFRIGERATED",
+      "label": "Refrigerated",
+      "minC": 2,
+      "maxC": 8,
+      "typicalGoods": "Vaccines, insulin, many biologics",
+      "colorHex": "#22d3ee"
+    },
+    {
+      "id": "CHILLED_FOOD",
+      "label": "Chilled food",
+      "minC": 0,
+      "maxC": 4,
+      "typicalGoods": "Dairy, meat, ready meals",
+      "colorHex": "#60a5fa"
+    },
+    {
+      "id": "FROZEN_PHARMA",
+      "label": "Frozen (pharma)",
+      "minC": -25,
+      "maxC": -10,
+      "typicalGoods": "Some vaccines and biologics",
+      "colorHex": "#818cf8"
+    },
+    {
+      "id": "FROZEN_FOOD",
+      "label": "Frozen (food)",
+      "minC": -30,
+      "maxC": -18,
+      "typicalGoods": "Frozen food",
+      "colorHex": "#6366f1"
+    },
+    {
+      "id": "ULTRA_LOW",
+      "label": "Ultra-low",
+      "minC": -90,
+      "maxC": -60,
+      "typicalGoods": "mRNA vaccines, some cell products (dry-ice shippers)",
+      "colorHex": "#c084fc"
+    },
+    {
+      "id": "CRYOGENIC",
+      "label": "Cryogenic",
+      "minC": -196,
+      "maxC": -150,
+      "typicalGoods": "Cell & gene therapies (liquid-nitrogen dry shippers)",
+      "colorHex": "#e879f9"
+    }
+  ],
+  "bloodComponents": [
+    {
+      "id": "RED_CELLS",
+      "label": "Blood: red cells",
+      "minC": 2,
+      "maxC": 6,
+      "note": "Validated blood cooler"
+    },
+    {
+      "id": "PLATELETS",
+      "label": "Blood: platelets",
+      "minC": 20,
+      "maxC": 24,
+      "note": "With gentle agitation"
+    },
+    {
+      "id": "PLASMA",
+      "label": "Blood: plasma",
+      "minC": -40,
+      "maxC": -18,
+      "note": "−18 °C or colder"
+    }
+  ]
+}

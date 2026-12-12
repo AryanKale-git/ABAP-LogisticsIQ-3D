@@ -1,0 +1,227 @@
+[
+  {
+    "id": "fmcg-ftl",
+    "name": "FMCG full truckload",
+    "description": "Mixed FMCG pallets and cartons from Bhiwandi DC to a Pune distributor.",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "lines": [
+      {
+        "itemId": "SKU-001",
+        "qty": 7,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-002",
+        "qty": 6,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-003",
+        "qty": 6,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-004",
+        "qty": 4,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-007",
+        "qty": 56,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-008",
+        "qty": 50,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-009",
+        "qty": 42,
+        "dropStop": 1
+      }
+    ]
+  },
+  {
+    "id": "ecom-4-stop",
+    "name": "E-commerce 4-stop route",
+    "description": "Parcels for four drops in one city; stop 1 must be nearest the doors.",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "lines": [
+      {
+        "itemId": "SKU-013",
+        "qty": 52,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-014",
+        "qty": 39,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-015",
+        "qty": 39,
+        "dropStop": 2
+      },
+      {
+        "itemId": "SKU-016",
+        "qty": 46,
+        "dropStop": 2
+      },
+      {
+        "itemId": "SKU-017",
+        "qty": 39,
+        "dropStop": 3
+      },
+      {
+        "itemId": "SKU-018",
+        "qty": 46,
+        "dropStop": 3
+      },
+      {
+        "itemId": "SKU-013",
+        "qty": 39,
+        "dropStop": 4
+      },
+      {
+        "itemId": "SKU-015",
+        "qty": 39,
+        "dropStop": 4
+      }
+    ]
+  },
+  {
+    "id": "vaccine-reefer",
+    "name": "Vaccine reefer (2–8 °C)",
+    "description": "Routine immunisation resupply: vaccine shippers in a 32 ft reefer.",
+    "freightType": "PHARMA",
+    "vehicleId": "REEFER_32FT",
+    "lines": [
+      {
+        "itemId": "SKU-023",
+        "qty": 60,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-024",
+        "qty": 50,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-025",
+        "qty": 40,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-026",
+        "qty": 40,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-027",
+        "qty": 30,
+        "dropStop": 1
+      }
+    ]
+  },
+  {
+    "id": "multi-temp-grocery",
+    "name": "Multi-temp grocery (chilled + frozen + ambient)",
+    "description": "One trailer, three compartments: frozen front, chilled middle, ambient rear.",
+    "freightType": "COLD_CHAIN_FOOD",
+    "vehicleId": "MULTI_TEMP_TRAILER",
+    "lines": [
+      {
+        "itemId": "SKU-042",
+        "qty": 84,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-043",
+        "qty": 70,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-044",
+        "qty": 56,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-038",
+        "qty": 4,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-039",
+        "qty": 4,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-040",
+        "qty": 3,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-002",
+        "qty": 4,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-011",
+        "qty": 56,
+        "dropStop": 1
+      }
+    ]
+  },
+  {
+    "id": "hospital-emergency",
+    "name": "Hospital emergency resupply (critical)",
+    "description": "Blood, emergency drugs and oxygen for a trauma centre, critical items at the doors.",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "TRUCK_19FT",
+    "lines": [
+      {
+        "itemId": "SKU-032",
+        "qty": 8,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-033",
+        "qty": 5,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-036",
+        "qty": 13,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-037",
+        "qty": 8,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-034",
+        "qty": 16,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-035",
+        "qty": 10,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-019",
+        "qty": 39,
+        "dropStop": 1
+      },
+      {
+        "itemId": "SKU-020",
+        "qty": 31,
+        "dropStop": 1
+      }
+    ]
+  }
+]

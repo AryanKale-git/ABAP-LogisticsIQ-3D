@@ -1,0 +1,922 @@
+[
+  {
+    "id": "S-101",
+    "origin": "Kolkata",
+    "destination": "Lucknow",
+    "lane": "Kolkata → Lucknow",
+    "freightType": "FRAGILE_HIGH_VALUE",
+    "vehicleId": "TRUCK_24FT",
+    "status": "DELIVERED",
+    "fillPct": 70.2,
+    "departure": "2026-12-02T02:00:00.000Z",
+    "eta": "2026-12-03T02:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      22.5726,
+      88.3639
+    ],
+    "destLatLng": [
+      26.8467,
+      80.9462
+    ]
+  },
+  {
+    "id": "S-102",
+    "origin": "Hyderabad",
+    "destination": "Nagpur",
+    "lane": "Hyderabad → Nagpur",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "status": "LOADING",
+    "fillPct": 43.1,
+    "departure": "2026-11-29T20:00:00.000Z",
+    "eta": "2026-11-30T14:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      17.385,
+      78.4867
+    ],
+    "destLatLng": [
+      21.1458,
+      79.0882
+    ]
+  },
+  {
+    "id": "S-103",
+    "origin": "Chennai",
+    "destination": "Hyderabad",
+    "lane": "Chennai → Hyderabad",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "IN_TRANSIT",
+    "fillPct": 93.6,
+    "departure": "2026-11-28T11:00:00.000Z",
+    "eta": "2026-11-28T21:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": true,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      17.385,
+      78.4867
+    ]
+  },
+  {
+    "id": "S-104",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "status": "PLANNED",
+    "fillPct": 46.5,
+    "departure": "2026-12-01T02:00:00.000Z",
+    "eta": "2026-12-01T17:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  },
+  {
+    "id": "S-105",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "DELIVERED",
+    "fillPct": 22.4,
+    "departure": "2026-11-29T11:00:00.000Z",
+    "eta": "2026-11-29T21:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": true,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-106",
+    "origin": "Mumbai",
+    "destination": "Indore",
+    "lane": "Mumbai → Indore",
+    "freightType": "FRAGILE_HIGH_VALUE",
+    "vehicleId": "TRUCK_24FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 50.8,
+    "departure": "2026-12-02T17:00:00.000Z",
+    "eta": "2026-12-03T10:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      22.7196,
+      75.8577
+    ]
+  },
+  {
+    "id": "S-107",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "FRAGILE_HIGH_VALUE",
+    "vehicleId": "TRUCK_24FT",
+    "status": "DELIVERED",
+    "fillPct": 51.5,
+    "departure": "2026-11-28T23:00:00.000Z",
+    "eta": "2026-11-29T09:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-108",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "PLANNED",
+    "fillPct": 43.7,
+    "departure": "2026-11-29T09:00:00.000Z",
+    "eta": "2026-11-30T01:00:00.000Z",
+    "onTime": true,
+    "inFull": false,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  },
+  {
+    "id": "S-109",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_24FT",
+    "status": "PLANNED",
+    "fillPct": 35.5,
+    "departure": "2026-12-01T09:00:00.000Z",
+    "eta": "2026-12-02T10:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  },
+  {
+    "id": "S-110",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "LOADING",
+    "fillPct": 52.7,
+    "departure": "2026-11-29T16:00:00.000Z",
+    "eta": "2026-11-30T05:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": true,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-111",
+    "origin": "Hyderabad",
+    "destination": "Nagpur",
+    "lane": "Hyderabad → Nagpur",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 87.6,
+    "departure": "2026-12-01T06:00:00.000Z",
+    "eta": "2026-12-02T00:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      17.385,
+      78.4867
+    ],
+    "destLatLng": [
+      21.1458,
+      79.0882
+    ]
+  },
+  {
+    "id": "S-112",
+    "origin": "Kolkata",
+    "destination": "Lucknow",
+    "lane": "Kolkata → Lucknow",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "PLANNED",
+    "fillPct": 51.6,
+    "departure": "2026-11-28T08:00:00.000Z",
+    "eta": "2026-11-28T21:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      22.5726,
+      88.3639
+    ],
+    "destLatLng": [
+      26.8467,
+      80.9462
+    ]
+  },
+  {
+    "id": "S-113",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "lane": "Delhi → Jaipur",
+    "freightType": "COLD_CHAIN_FOOD",
+    "vehicleId": "MULTI_TEMP_TRAILER",
+    "status": "DELAYED",
+    "fillPct": 92.7,
+    "departure": "2026-11-30T08:00:00.000Z",
+    "eta": "2026-11-30T22:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      28.6139,
+      77.209
+    ],
+    "destLatLng": [
+      26.9124,
+      75.7873
+    ]
+  },
+  {
+    "id": "S-114",
+    "origin": "Gurugram",
+    "destination": "Lucknow",
+    "lane": "Gurugram → Lucknow",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "DELIVERED",
+    "fillPct": 59.8,
+    "departure": "2026-11-28T16:00:00.000Z",
+    "eta": "2026-11-28T23:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      28.4595,
+      77.0266
+    ],
+    "destLatLng": [
+      26.8467,
+      80.9462
+    ]
+  },
+  {
+    "id": "S-115",
+    "origin": "Hyderabad",
+    "destination": "Nagpur",
+    "lane": "Hyderabad → Nagpur",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "IN_TRANSIT",
+    "fillPct": 42.4,
+    "departure": "2026-11-30T01:00:00.000Z",
+    "eta": "2026-11-30T22:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": true,
+    "originLatLng": [
+      17.385,
+      78.4867
+    ],
+    "destLatLng": [
+      21.1458,
+      79.0882
+    ]
+  },
+  {
+    "id": "S-116",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "PHARMA",
+    "vehicleId": "REEFER_32FT",
+    "status": "EXCURSION",
+    "fillPct": 80.6,
+    "departure": "2026-12-02T07:00:00.000Z",
+    "eta": "2026-12-03T03:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-117",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "PHARMA",
+    "vehicleId": "REEFER_32FT",
+    "status": "DELIVERED",
+    "fillPct": 24.8,
+    "departure": "2026-12-02T05:00:00.000Z",
+    "eta": "2026-12-02T19:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  },
+  {
+    "id": "S-118",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "DELIVERED",
+    "fillPct": 47.8,
+    "departure": "2026-11-29T19:00:00.000Z",
+    "eta": "2026-11-30T13:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": true,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  },
+  {
+    "id": "S-119",
+    "origin": "Chennai",
+    "destination": "Hyderabad",
+    "lane": "Chennai → Hyderabad",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "status": "EXCURSION",
+    "fillPct": 92.3,
+    "departure": "2026-11-29T16:00:00.000Z",
+    "eta": "2026-11-30T05:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      17.385,
+      78.4867
+    ]
+  },
+  {
+    "id": "S-120",
+    "origin": "Chennai",
+    "destination": "Hyderabad",
+    "lane": "Chennai → Hyderabad",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "status": "EXCURSION",
+    "fillPct": 50.3,
+    "departure": "2026-11-30T21:00:00.000Z",
+    "eta": "2026-12-01T12:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      17.385,
+      78.4867
+    ]
+  },
+  {
+    "id": "S-121",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "status": "DELIVERED",
+    "fillPct": 82.6,
+    "departure": "2026-12-02T00:00:00.000Z",
+    "eta": "2026-12-02T11:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-122",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "status": "LOADING",
+    "fillPct": 82.5,
+    "departure": "2026-12-01T00:00:00.000Z",
+    "eta": "2026-12-01T21:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-123",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "lane": "Delhi → Jaipur",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "DELIVERED",
+    "fillPct": 89.7,
+    "departure": "2026-12-02T14:00:00.000Z",
+    "eta": "2026-12-03T02:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      28.6139,
+      77.209
+    ],
+    "destLatLng": [
+      26.9124,
+      75.7873
+    ]
+  },
+  {
+    "id": "S-124",
+    "origin": "Mumbai",
+    "destination": "Pune",
+    "lane": "Mumbai → Pune",
+    "freightType": "COLD_CHAIN_FOOD",
+    "vehicleId": "MULTI_TEMP_TRAILER",
+    "status": "DELAYED",
+    "fillPct": 80.2,
+    "departure": "2026-11-28T22:00:00.000Z",
+    "eta": "2026-11-29T01:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      18.5204,
+      73.8567
+    ]
+  },
+  {
+    "id": "S-125",
+    "origin": "Mumbai",
+    "destination": "Pune",
+    "lane": "Mumbai → Pune",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "DELIVERED",
+    "fillPct": 58.5,
+    "departure": "2026-12-01T15:00:00.000Z",
+    "eta": "2026-12-01T19:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      18.5204,
+      73.8567
+    ]
+  },
+  {
+    "id": "S-126",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 54.5,
+    "departure": "2026-11-30T10:00:00.000Z",
+    "eta": "2026-12-01T01:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-127",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "FRAGILE_HIGH_VALUE",
+    "vehicleId": "TRUCK_24FT",
+    "status": "EXCURSION",
+    "fillPct": 61.3,
+    "departure": "2026-11-28T13:00:00.000Z",
+    "eta": "2026-11-29T10:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-128",
+    "origin": "Mumbai",
+    "destination": "Indore",
+    "lane": "Mumbai → Indore",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "EXCURSION",
+    "fillPct": 46.3,
+    "departure": "2026-11-29T03:00:00.000Z",
+    "eta": "2026-11-30T00:00:00.000Z",
+    "onTime": true,
+    "inFull": false,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      22.7196,
+      75.8577
+    ]
+  },
+  {
+    "id": "S-129",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "lane": "Delhi → Jaipur",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "status": "DELAYED",
+    "fillPct": 38.2,
+    "departure": "2026-11-30T01:00:00.000Z",
+    "eta": "2026-11-30T23:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      28.6139,
+      77.209
+    ],
+    "destLatLng": [
+      26.9124,
+      75.7873
+    ]
+  },
+  {
+    "id": "S-130",
+    "origin": "Mumbai",
+    "destination": "Pune",
+    "lane": "Mumbai → Pune",
+    "freightType": "FRAGILE_HIGH_VALUE",
+    "vehicleId": "TRUCK_24FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 76.9,
+    "departure": "2026-11-29T02:00:00.000Z",
+    "eta": "2026-11-30T04:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      18.5204,
+      73.8567
+    ]
+  },
+  {
+    "id": "S-131",
+    "origin": "Chennai",
+    "destination": "Bengaluru",
+    "lane": "Chennai → Bengaluru",
+    "freightType": "FRAGILE_HIGH_VALUE",
+    "vehicleId": "TRUCK_24FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 63.2,
+    "departure": "2026-11-29T22:00:00.000Z",
+    "eta": "2026-11-30T13:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      13.0827,
+      80.2707
+    ],
+    "destLatLng": [
+      12.9716,
+      77.5946
+    ]
+  },
+  {
+    "id": "S-132",
+    "origin": "Bengaluru",
+    "destination": "Kochi",
+    "lane": "Bengaluru → Kochi",
+    "freightType": "HAZMAT",
+    "vehicleId": "TRUCK_32FT",
+    "status": "EXCURSION",
+    "fillPct": 47.4,
+    "departure": "2026-12-01T17:00:00.000Z",
+    "eta": "2026-12-01T21:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      12.9716,
+      77.5946
+    ],
+    "destLatLng": [
+      9.9312,
+      76.2673
+    ]
+  },
+  {
+    "id": "S-133",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "lane": "Delhi → Jaipur",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "status": "EXCURSION",
+    "fillPct": 52.8,
+    "departure": "2026-11-30T05:00:00.000Z",
+    "eta": "2026-11-30T12:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      28.6139,
+      77.209
+    ],
+    "destLatLng": [
+      26.9124,
+      75.7873
+    ]
+  },
+  {
+    "id": "S-134",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "lane": "Delhi → Jaipur",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 40.3,
+    "departure": "2026-12-01T07:00:00.000Z",
+    "eta": "2026-12-01T18:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      28.6139,
+      77.209
+    ],
+    "destLatLng": [
+      26.9124,
+      75.7873
+    ]
+  },
+  {
+    "id": "S-135",
+    "origin": "Hyderabad",
+    "destination": "Nagpur",
+    "lane": "Hyderabad → Nagpur",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "status": "DELAYED",
+    "fillPct": 61.1,
+    "departure": "2026-12-01T05:00:00.000Z",
+    "eta": "2026-12-01T14:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      17.385,
+      78.4867
+    ],
+    "destLatLng": [
+      21.1458,
+      79.0882
+    ]
+  },
+  {
+    "id": "S-136",
+    "origin": "Mumbai",
+    "destination": "Pune",
+    "lane": "Mumbai → Pune",
+    "freightType": "PHARMA",
+    "vehicleId": "REEFER_32FT",
+    "status": "LOADING",
+    "fillPct": 93.6,
+    "departure": "2026-12-02T08:00:00.000Z",
+    "eta": "2026-12-03T00:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      18.5204,
+      73.8567
+    ]
+  },
+  {
+    "id": "S-137",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "GENERAL",
+    "vehicleId": "TRUCK_32FT",
+    "status": "IN_TRANSIT",
+    "fillPct": 48.3,
+    "departure": "2026-11-29T11:00:00.000Z",
+    "eta": "2026-11-29T21:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  },
+  {
+    "id": "S-138",
+    "origin": "Hyderabad",
+    "destination": "Nagpur",
+    "lane": "Hyderabad → Nagpur",
+    "freightType": "ECOMMERCE_MULTIDROP",
+    "vehicleId": "TRUCK_19FT",
+    "status": "EXCURSION",
+    "fillPct": 80.7,
+    "departure": "2026-11-30T01:00:00.000Z",
+    "eta": "2026-11-30T22:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      17.385,
+      78.4867
+    ],
+    "destLatLng": [
+      21.1458,
+      79.0882
+    ]
+  },
+  {
+    "id": "S-139",
+    "origin": "Hyderabad",
+    "destination": "Nagpur",
+    "lane": "Hyderabad → Nagpur",
+    "freightType": "PHARMA",
+    "vehicleId": "REEFER_32FT",
+    "status": "DELIVERED",
+    "fillPct": 56.3,
+    "departure": "2026-11-30T05:00:00.000Z",
+    "eta": "2026-11-30T08:00:00.000Z",
+    "onTime": false,
+    "inFull": true,
+    "greenCorridor": false,
+    "originLatLng": [
+      17.385,
+      78.4867
+    ],
+    "destLatLng": [
+      21.1458,
+      79.0882
+    ]
+  },
+  {
+    "id": "S-140",
+    "origin": "Mumbai",
+    "destination": "Ahmedabad",
+    "lane": "Mumbai → Ahmedabad",
+    "freightType": "CRITICAL_MEDICAL",
+    "vehicleId": "VAN",
+    "status": "DELIVERED",
+    "fillPct": 54.3,
+    "departure": "2026-12-02T07:00:00.000Z",
+    "eta": "2026-12-03T09:00:00.000Z",
+    "onTime": true,
+    "inFull": true,
+    "greenCorridor": true,
+    "originLatLng": [
+      19.076,
+      72.8777
+    ],
+    "destLatLng": [
+      23.0225,
+      72.5714
+    ]
+  }
+]

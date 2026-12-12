@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>LoadLens 3D</title>
+    <script>
+      // SPA fallback for GitHub Pages: remember the requested path and load the app shell.
+      // The app's index.html restores the path from sessionStorage.
+      (function () {
+        var l = window.location;
+        sessionStorage.setItem('spa-redirect', l.pathname + l.search + l.hash);
+        // Base path segments: 1 for "/<repo>/" deployments, 0 for root deployments.
+        var segments = l.hostname.endsWith('github.io') ? 1 : 0;
+        var base = l.pathname.split('/').slice(0, 1 + segments).join('/') + '/';
+        l.replace(l.protocol + '//' + l.host + base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

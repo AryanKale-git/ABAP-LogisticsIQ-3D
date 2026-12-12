@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "INV-0001",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-001",
+    "batch": "B2402-342",
+    "qty": 80,
+    "expiry": "2027-04-28",
+    "bin": "D-09-2"
+  },
+  {
+    "id": "INV-0002",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-001",
+    "batch": "B2636-606",
+    "qty": 216,
+    "expiry": "2027-07-22",
+    "bin": "F-06-1"
+  },
+  {
+    "id": "INV-0003",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-001",
+    "batch": "B2419-335",
+    "qty": 74,
+    "expiry": "2027-10-04",
+    "bin": "E-08-4"
+  },
+  {
+    "id": "INV-0004",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-002",
+    "batch": "B2429-368",
+    "qty": 81,
+    "expiry": "2028-08-08",
+    "bin": "F-05-1"
+  },
+  {
+    "id": "INV-0005",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-003",
+    "batch": "B2611-468",
+    "qty": 111,
+    "expiry": "2028-03-05",
+    "bin": "F-10-1"
+  },
+  {
+    "id": "INV-0006",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-004",
+    "batch": "B2631-960",
+    "qty": 201,
+    "expiry": "2028-04-09",
+    "bin": "E-04-2"
+  },
+  {
+    "id": "INV-0007",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-005",
+    "batch": "B2646-685",
+    "qty": 37,
+    "expiry": "2026-12-17",
+    "bin": "A-02-2"
+  },
+  {
+    "id": "INV-0008",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-005",
+    "batch": "B2414-281",
+    "qty": 95,
+    "expiry": "2027-11-13",
+    "bin": "D-01-3"
+  },
+  {
+    "id": "INV-0009",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-005",
+    "batch": "B2450-713",
+    "qty": 161,
+    "expiry": "2027-10-12",
+    "bin": "F-02-1"
+  },
+  {
+    "id": "INV-0010",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-006",
+    "batch": "B2410-410",
+    "qty": 125,
+    "expiry": "2027-01-03",
+    "bin": "D-07-1"
+  },
+  {
+    "id": "INV-0011",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-007",
+    "batch": "B2543-403",
+    "qty": 972,
+    "expiry": "2028-10-01",
+    "bin": "B-05-3"
+  },
+  {
+    "id": "INV-0012",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-008",
+    "batch": "B2415-995",
+    "qty": 126,
+    "expiry": "2027-01-25",
+    "bin": "D-01-4"
+  },
+  {
+    "id": "INV-0013",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-008",
+    "batch": "B2620-294",
+    "qty": 120,
+    "expiry": "2027-07-31",
+    "bin": "C-02-1"
+  },
+  {
+    "id": "INV-0014",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-009",
+    "batch": "B2508-702",
+    "qty": 1671,
+    "expiry": "2027-07-08",
+    "bin": "C-11-2"
+  },
+  {
+    "id": "INV-0015",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-010",
+    "batch": "B2635-858",
+    "qty": 51,
+    "expiry": "2028-09-12",
+    "bin": "F-04-2"
+  },
+  {
+    "id": "INV-0016",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-010",
+    "batch": "B2638-493",
+    "qty": 145,
+    "expiry": "2028-01-20",
+    "bin": "E-08-4"
+  },
+  {
+    "id": "INV-0017",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-011",
+    "batch": "B2403-455",
+    "qty": 477,
+    "expiry": "2028-09-05",
+    "bin": "C-09-4"
+  },
+  {
+    "id": "INV-0018",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-011",
+    "batch": "B2628-671",
+    "qty": 454,
+    "expiry": "2028-10-14",
+    "bin": "F-07-1"
+  },
+  {
+    "id": "INV-0019",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-011",
+    "batch": "B2510-830",
+    "qty": 77,
+    "expiry": "2028-08-28",
+    "bin": "C-11-3"
+  },
+  {
+    "id": "INV-0020",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-012",
+    "batch": "B2522-156",
+    "qty": 475,
+    "expiry": "2028-05-15",
+    "bin": "D-08-1"
+  },
+  {
+    "id": "INV-0021",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-012",
+    "batch": "B2526-822",
+    "qty": 266,
+    "expiry": "2027-06-29",
+    "bin": "A-09-2"
+  },
+  {
+    "id": "INV-0022",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-013",
+    "batch": "B2638-444",
+    "qty": 213,
+    "expiry": "2028-03-19",
+    "bin": "B-03-3"
+  },
+  {
+    "id": "INV-0023",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-013",
+    "batch": "B2449-915",
+    "qty": 140,
+    "expiry": "2028-07-12",
+    "bin": "B-08-1"
+  },
+  {
+    "id": "INV-0024",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-014",
+    "batch": "B2638-484",
+    "qty": 285,
+    "expiry": "2027-05-28",
+    "bin": "C-02-3"
+  },
+  {
+    "id": "INV-0025",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-014",
+    "batch": "B2511-875",
+    "qty": 318,
+    "expiry": "2028-11-19",
+    "bin": "C-02-3"
+  },
+  {
+    "id": "INV-0026",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-015",
+    "batch": "B2517-674",
+    "qty": 1416,
+    "expiry": "2028-05-28",
+    "bin": "A-01-2"
+  },
+  {
+    "id": "INV-0027",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-015",
+    "batch": "B2450-247",
+    "qty": 218,
+    "expiry": "2028-01-22",
+    "bin": "A-03-4"
+  },
+  {
+    "id": "INV-0028",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-016",
+    "batch": "B2529-847",
+    "qty": 190,
+    "expiry": "2028-03-27",
+    "bin": "D-02-2"
+  },
+  {
+    "id": "INV-0029",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-016",
+    "batch": "B2627-782",
+    "qty": 20,
+    "expiry": "2027-11-12",
+    "bin": "B-11-1"
+  },
+  {
+    "id": "INV-0030",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-017",
+    "batch": "B2548-611",
+    "qty": 752,
+    "expiry": "2028-01-13",
+    "bin": "D-12-2"
+  },
+  {
+    "id": "INV-0031",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-017",
+    "batch": "B2414-430",
+    "qty": 1003,
+    "expiry": "2027-08-03",
+    "bin": "D-08-1"
+  },
+  {
+    "id": "INV-0032",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-018",
+    "batch": "B2532-698",
+    "qty": 315,
+    "expiry": "2027-06-05",
+    "bin": "E-11-1"
+  },
+  {
+    "id": "INV-0033",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-018",
+    "batch": "B2601-303",
+    "qty": 18,
+    "expiry": "2027-05-24",
+    "bin": "E-02-1"
+  },
+  {
+    "id": "INV-0034",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-018",
+    "batch": "B2412-188",
+    "qty": 319,
+    "expiry": "2028-08-05",
+    "bin": "D-06-3"
+  },
+  {
+    "id": "INV-0035",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-019",
+    "batch": "B2618-244",
+    "qty": 471,
+    "expiry": "2028-04-12",
+    "bin": "B-06-2"
+  },
+  {
+    "id": "INV-0036",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-019",
+    "batch": "B2651-394",
+    "qty": 62,
+    "expiry": "2027-07-20",
+    "bin": "A-08-4"
+  },
+  {
+    "id": "INV-0037",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-020",
+    "batch": "B2523-827",
+    "qty": 1267,
+    "expiry": "2028-03-21",
+    "bin": "A-04-3"
+  },
+  {
+    "id": "INV-0038",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-020",
+    "batch": "B2501-682",
+    "qty": 849,
+    "expiry": "2028-02-03",
+    "bin": "C-08-4"
+  },
+  {
+    "id": "INV-0039",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-021",
+    "batch": "B2421-636",
+    "qty": 43,
+    "expiry": "2027-09-25",
+    "bin": "E-04-4"
+  },
+  {
+    "id": "INV-0040",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-021",
+    "batch": "B2611-266",
+    "qty": 25,
+    "expiry": "2027-01-01",
+    "bin": "F-01-2"
+  },
+  {
+    "id": "INV-0041",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-022",
+    "batch": "B2524-301",
+    "qty": 704,
+    "expiry": "2027-10-05",
+    "bin": "A-10-1"
+  },
+  {
+    "id": "INV-0042",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-023",
+    "batch": "B2417-880",
+    "qty": 758,
+    "expiry": "2027-05-18",
+    "bin": "A-02-4"
+  },
+  {
+    "id": "INV-0043",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-024",
+    "batch": "B2642-775",
+    "qty": 115,
+    "expiry": "2026-12-12",
+    "bin": "F-11-2"
+  },
+  {
+    "id": "INV-0044",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-024",
+    "batch": "B2522-643",
+    "qty": 43,
+    "expiry": "2027-06-07",
+    "bin": "E-11-1"
+  },
+  {
+    "id": "INV-0045",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-025",
+    "batch": "B2627-428",
+    "qty": 431,
+    "expiry": "2027-08-16",
+    "bin": "E-01-2"
+  },
+  {
+    "id": "INV-0046",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-025",
+    "batch": "B2543-533",
+    "qty": 612,
+    "expiry": "2027-06-06",
+    "bin": "C-08-3"
+  },
+  {
+    "id": "INV-0047",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-025",
+    "batch": "B2502-616",
+    "qty": 455,
+    "expiry": "2026-12-09",
+    "bin": "B-12-2"
+  },
+  {
+    "id": "INV-0048",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-026",
+    "batch": "B2517-163",
+    "qty": 8,
+    "expiry": "2027-09-06",
+    "bin": "B-10-4"
+  },
+  {
+    "id": "INV-0049",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-026",
+    "batch": "B2613-654",
+    "qty": 19,
+    "expiry": "2027-08-07",
+    "bin": "B-06-1"
+  },
+  {
+    "id": "INV-0050",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-027",
+    "batch": "B2630-529",
+    "qty": 173,
+    "expiry": "2027-03-27",
+    "bin": "A-03-2"
+  },
+  {
+    "id": "INV-0051",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-028",
+    "batch": "B2416-515",
+    "qty": 7,
+    "expiry": "2027-08-19",
+    "bin": "F-12-3"
+  },
+  {
+    "id": "INV-0052",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-028",
+    "batch": "B2402-928",
+    "qty": 13,
+    "expiry": "2027-09-23",
+    "bin": "D-04-1"
+  },
+  {
+    "id": "INV-0053",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-028",
+    "batch": "B2440-411",
+    "qty": 11,
+    "expiry": "2027-06-16",
+    "bin": "C-10-3"
+  },
+  {
+    "id": "INV-0054",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-029",
+    "batch": "B2604-581",
+    "qty": 189,
+    "expiry": "2027-10-20",
+    "bin": "B-03-1"
+  },
+  {
+    "id": "INV-0055",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-029",
+    "batch": "B2423-447",
+    "qty": 329,
+    "expiry": "2027-06-25",
+    "bin": "D-12-3"
+  },
+  {
+    "id": "INV-0056",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-030",
+    "batch": "B2437-936",
+    "qty": 41,
+    "expiry": "2027-09-16",
+    "bin": "E-11-1"
+  },
+  {
+    "id": "INV-0057",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-030",
+    "batch": "B2534-907",
+    "qty": 933,
+    "expiry": "2027-08-07",
+    "bin": "F-03-2"
+  },
+  {
+    "id": "INV-0058",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-030",
+    "batch": "B2624-564",
+    "qty": 607,
+    "expiry": "2027-02-25",
+    "bin": "D-11-2"
+  },
+  {
+    "id": "INV-0059",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-031",
+    "batch": "B2621-632",
+    "qty": 341,
+    "expiry": "2027-11-17",
+    "bin": "B-02-2"
+  },
+  {
+    "id": "INV-0060",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-031",
+    "batch": "B2440-103",
+    "qty": 280,
+    "expiry": "2027-10-27",
+    "bin": "D-08-4"
+  },
+  {
+    "id": "INV-0061",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-032",
+    "batch": "B2635-242",
+    "qty": 914,
+    "expiry": "2026-12-09",
+    "bin": "B-04-3"
+  },
+  {
+    "id": "INV-0062",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-032",
+    "batch": "B2534-509",
+    "qty": 732,
+    "expiry": "2027-07-31",
+    "bin": "B-09-3"
+  },
+  {
+    "id": "INV-0063",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-032",
+    "batch": "B2611-445",
+    "qty": 198,
+    "expiry": "2027-01-01",
+    "bin": "A-12-1"
+  },
+  {
+    "id": "INV-0064",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-033",
+    "batch": "B2520-546",
+    "qty": 22,
+    "expiry": "2027-11-29",
+    "bin": "B-07-1"
+  },
+  {
+    "id": "INV-0065",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-033",
+    "batch": "B2546-919",
+    "qty": 72,
+    "expiry": "2027-04-27",
+    "bin": "E-12-1"
+  },
+  {
+    "id": "INV-0066",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-034",
+    "batch": "B2644-572",
+    "qty": 257,
+    "expiry": "2027-07-18",
+    "bin": "F-04-3"
+  },
+  {
+    "id": "INV-0067",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-035",
+    "batch": "B2626-101",
+    "qty": 64,
+    "expiry": "2028-10-11",
+    "bin": "D-05-4"
+  },
+  {
+    "id": "INV-0068",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-035",
+    "batch": "B2507-943",
+    "qty": 402,
+    "expiry": "2028-06-04",
+    "bin": "E-03-2"
+  },
+  {
+    "id": "INV-0069",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-035",
+    "batch": "B2618-439",
+    "qty": 236,
+    "expiry": "2028-11-19",
+    "bin": "E-12-3"
+  },
+  {
+    "id": "INV-0070",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-036",
+    "batch": "B2518-466",
+    "qty": 333,
+    "expiry": "2028-01-13",
+    "bin": "F-12-3"
+  },
+  {
+    "id": "INV-0071",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-036",
+    "batch": "B2527-393",
+    "qty": 229,
+    "expiry": "2028-02-14",
+    "bin": "C-11-1"
+  },
+  {
+    "id": "INV-0072",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-037",
+    "batch": "B2518-669",
+    "qty": 1010,
+    "expiry": "2029-01-25",
+    "bin": "E-04-2"
+  },
+  {
+    "id": "INV-0073",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-038",
+    "batch": "B2648-613",
+    "qty": 43,
+    "expiry": "2026-12-20",
+    "bin": "D-04-2"
+  },
+  {
+    "id": "INV-0074",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-038",
+    "batch": "B2609-487",
+    "qty": 10,
+    "expiry": "2026-12-12",
+    "bin": "A-02-4"
+  },
+  {
+    "id": "INV-0075",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-038",
+    "batch": "B2634-205",
+    "qty": 28,
+    "expiry": "2026-12-13",
+    "bin": "A-12-1"
+  },
+  {
+    "id": "INV-0076",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-039",
+    "batch": "B2442-474",
+    "qty": 52,
+    "expiry": "2026-12-13",
+    "bin": "C-01-1"
+  },
+  {
+    "id": "INV-0077",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-039",
+    "batch": "B2420-330",
+    "qty": 104,
+    "expiry": "2026-12-04",
+    "bin": "A-07-2"
+  },
+  {
+    "id": "INV-0078",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-039",
+    "batch": "B2538-100",
+    "qty": 152,
+    "expiry": "2026-12-07",
+    "bin": "C-03-3"
+  },
+  {
+    "id": "INV-0079",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-040",
+    "batch": "B2547-189",
+    "qty": 176,
+    "expiry": "2026-12-16",
+    "bin": "B-09-3"
+  },
+  {
+    "id": "INV-0080",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-041",
+    "batch": "B2611-398",
+    "qty": 98,
+    "expiry": "2026-12-19",
+    "bin": "D-02-4"
+  },
+  {
+    "id": "INV-0081",
+    "warehouseId": "WH-COLD",
+    "itemId": "SKU-041",
+    "batch": "B2547-925",
+    "qty": 93,
+    "expiry": "2026-12-07",
+    "bin": "F-10-4"
+  },
+  {
+    "id": "INV-0082",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-042",
+    "batch": "B2642-219",
+    "qty": 669,
+    "expiry": "2027-02-25",
+    "bin": "D-04-1"
+  },
+  {
+    "id": "INV-0083",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-042",
+    "batch": "B2416-727",
+    "qty": 726,
+    "expiry": "2027-04-24",
+    "bin": "B-02-3"
+  },
+  {
+    "id": "INV-0084",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-043",
+    "batch": "B2524-485",
+    "qty": 61,
+    "expiry": "2027-08-12",
+    "bin": "C-06-2"
+  },
+  {
+    "id": "INV-0085",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-044",
+    "batch": "B2542-382",
+    "qty": 1224,
+    "expiry": "2027-02-13",
+    "bin": "C-02-4"
+  },
+  {
+    "id": "INV-0086",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-045",
+    "batch": "B2519-465",
+    "qty": 1187,
+    "expiry": "2027-06-02",
+    "bin": "C-08-1"
+  },
+  {
+    "id": "INV-0087",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-045",
+    "batch": "B2619-107",
+    "qty": 533,
+    "expiry": "2027-06-01",
+    "bin": "B-03-3"
+  },
+  {
+    "id": "INV-0088",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-046",
+    "batch": "B2507-889",
+    "qty": 484,
+    "expiry": "2027-03-30",
+    "bin": "C-01-3"
+  },
+  {
+    "id": "INV-0089",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-046",
+    "batch": "B2421-696",
+    "qty": 41,
+    "expiry": "2027-02-06",
+    "bin": "C-09-4"
+  },
+  {
+    "id": "INV-0090",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-046",
+    "batch": "B2622-211",
+    "qty": 495,
+    "expiry": "2027-02-27",
+    "bin": "F-06-2"
+  },
+  {
+    "id": "INV-0091",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-047",
+    "batch": "B2510-414",
+    "qty": 1920,
+    "expiry": "2028-04-20",
+    "bin": "B-07-3"
+  },
+  {
+    "id": "INV-0092",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-048",
+    "batch": "B2421-874",
+    "qty": 861,
+    "expiry": "2028-07-19",
+    "bin": "C-04-3"
+  },
+  {
+    "id": "INV-0093",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-049",
+    "batch": "B2542-502",
+    "qty": 468,
+    "expiry": "2027-10-06",
+    "bin": "E-05-2"
+  },
+  {
+    "id": "INV-0094",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-050",
+    "batch": "B2408-582",
+    "qty": 323,
+    "expiry": "2027-08-06",
+    "bin": "F-03-4"
+  },
+  {
+    "id": "INV-0095",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-050",
+    "batch": "B2552-621",
+    "qty": 301,
+    "expiry": "2026-12-30",
+    "bin": "E-05-3"
+  },
+  {
+    "id": "INV-0096",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-050",
+    "batch": "B2633-497",
+    "qty": 892,
+    "expiry": "2027-06-15",
+    "bin": "D-11-3"
+  },
+  {
+    "id": "INV-0097",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-051",
+    "batch": "B2534-198",
+    "qty": 482,
+    "expiry": "2027-04-12",
+    "bin": "F-08-4"
+  },
+  {
+    "id": "INV-0098",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-052",
+    "batch": "B2602-546",
+    "qty": 33,
+    "expiry": "2028-04-29",
+    "bin": "F-05-1"
+  },
+  {
+    "id": "INV-0099",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-053",
+    "batch": "B2646-859",
+    "qty": 619,
+    "expiry": "2026-12-11",
+    "bin": "D-12-4"
+  },
+  {
+    "id": "INV-0100",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-053",
+    "batch": "B2422-638",
+    "qty": 1383,
+    "expiry": "2027-11-08",
+    "bin": "A-06-4"
+  },
+  {
+    "id": "INV-0101",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-053",
+    "batch": "B2428-544",
+    "qty": 794,
+    "expiry": "2028-03-13",
+    "bin": "C-02-4"
+  },
+  {
+    "id": "INV-0102",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-054",
+    "batch": "B2616-991",
+    "qty": 46,
+    "expiry": "2027-08-17",
+    "bin": "D-12-4"
+  },
+  {
+    "id": "INV-0103",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-055",
+    "batch": "B2610-287",
+    "qty": 113,
+    "expiry": "2026-12-16",
+    "bin": "A-02-3"
+  },
+  {
+    "id": "INV-0104",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-055",
+    "batch": "B2423-110",
+    "qty": 95,
+    "expiry": "2028-06-11",
+    "bin": "A-06-2"
+  },
+  {
+    "id": "INV-0105",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-055",
+    "batch": "B2438-688",
+    "qty": 86,
+    "expiry": "2028-06-14",
+    "bin": "B-02-3"
+  },
+  {
+    "id": "INV-0106",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-056",
+    "batch": "B2427-669",
+    "qty": 102,
+    "expiry": "2028-10-11",
+    "bin": "C-03-4"
+  },
+  {
+    "id": "INV-0107",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-056",
+    "batch": "B2603-870",
+    "qty": 19,
+    "expiry": "2027-07-23",
+    "bin": "F-03-4"
+  },
+  {
+    "id": "INV-0108",
+    "warehouseId": "WH-AMB",
+    "itemId": "SKU-056",
+    "batch": "B2515-943",
+    "qty": 71,
+    "expiry": "2028-02-27",
+    "bin": "D-10-3"
+  },
+  {
+    "id": "INV-0109",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-057",
+    "batch": "B2552-741",
+    "qty": 994,
+    "expiry": "2027-09-08",
+    "bin": "C-11-2"
+  },
+  {
+    "id": "INV-0110",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-057",
+    "batch": "B2548-706",
+    "qty": 666,
+    "expiry": "2028-04-20",
+    "bin": "F-06-3"
+  },
+  {
+    "id": "INV-0111",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-058",
+    "batch": "B2528-263",
+    "qty": 726,
+    "expiry": "2028-08-02",
+    "bin": "D-04-1"
+  },
+  {
+    "id": "INV-0112",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-059",
+    "batch": "B2539-578",
+    "qty": 114,
+    "expiry": "2027-11-19",
+    "bin": "B-09-3"
+  },
+  {
+    "id": "INV-0113",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-059",
+    "batch": "B2419-333",
+    "qty": 37,
+    "expiry": "2028-10-07",
+    "bin": "F-03-4"
+  },
+  {
+    "id": "INV-0114",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-059",
+    "batch": "B2435-310",
+    "qty": 65,
+    "expiry": "2028-07-05",
+    "bin": "E-06-4"
+  },
+  {
+    "id": "INV-0115",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-060",
+    "batch": "B2523-890",
+    "qty": 1637,
+    "expiry": "2028-05-09",
+    "bin": "F-05-1"
+  },
+  {
+    "id": "INV-0116",
+    "warehouseId": "WH-FRZ",
+    "itemId": "SKU-060",
+    "batch": "B2639-189",
+    "qty": 177,
+    "expiry": "2028-10-24",
+    "bin": "B-04-3"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "note": "Illustrative seed values for a demo. Not clinical guidance.",
+  "organs": [
+    {
+      "id": "HEART",
+      "label": "Heart",
+      "minHours": 4,
+      "maxHours": 6
+    },
+    {
+      "id": "LUNGS",
+      "label": "Lungs",
+      "minHours": 4,
+      "maxHours": 6
+    },
+    {
+      "id": "LIVER",
+      "label": "Liver",
+      "minHours": 8,
+      "maxHours": 12
+    },
+    {
+      "id": "PANCREAS",
+      "label": "Pancreas",
+      "minHours": 12,
+      "maxHours": 18
+    },
+    {
+      "id": "KIDNEY",
+      "label": "Kidney",
+      "minHours": 24,
+      "maxHours": 36
+    }
+  ],
+  "otherCargo": [
+    {
+      "id": "BLOOD_UNITS",
+      "label": "Blood units (validated cooler)",
+      "minHours": 4,
+      "maxHours": 6
+    },
+    {
+      "id": "EMERGENCY_DRUGS",
+      "label": "Emergency drugs (insulated shipper)",
+      "minHours": 8,
+      "maxHours": 12
+    },
+    {
+      "id": "OXYGEN",
+      "label": "Oxygen cylinders",
+      "minHours": 24,
+      "maxHours": 48
+    }
+  ]
+}

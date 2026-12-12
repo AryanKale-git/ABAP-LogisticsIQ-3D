@@ -1,0 +1,26 @@
+[
+  {
+    "id": "WH-AMB",
+    "name": "Bhiwandi ambient DC",
+    "city": "Mumbai region",
+    "zone": "AMBIENT",
+    "lat": 19.2967,
+    "lng": 73.0631
+  },
+  {
+    "id": "WH-COLD",
+    "name": "Chennai cold room (2–8 °C)",
+    "city": "Chennai",
+    "zone": "REFRIGERATED",
+    "lat": 13.0827,
+    "lng": 80.2707
+  },
+  {
+    "id": "WH-FRZ",
+    "name": "NCR freezer hub",
+    "city": "Delhi NCR",
+    "zone": "FROZEN_FOOD",
+    "lat": 28.4595,
+    "lng": 77.0266
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "month": "2026-07",
+    "avgFillManualPct": 57.3,
+    "avgFillOptimizedPct": 74.4,
+    "trucksSaved": 27,
+    "freightSavedInr": 460655,
+    "co2AvoidedKg": 8147,
+    "coldChainCompliancePct": 94.5,
+    "otifPct": 87,
+    "criticalOnTimePct": 92.6,
+    "excursions": 13
+  },
+  {
+    "month": "2026-08",
+    "avgFillManualPct": 57.2,
+    "avgFillOptimizedPct": 76.1,
+    "trucksSaved": 34,
+    "freightSavedInr": 520605,
+    "co2AvoidedKg": 10827,
+    "coldChainCompliancePct": 95.3,
+    "otifPct": 89.7,
+    "criticalOnTimePct": 94.9,
+    "excursions": 12
+  },
+  {
+    "month": "2026-09",
+    "avgFillManualPct": 60.3,
+    "avgFillOptimizedPct": 82.7,
+    "trucksSaved": 38,
+    "freightSavedInr": 653150,
+    "co2AvoidedKg": 12898,
+    "coldChainCompliancePct": 96.4,
+    "otifPct": 90.7,
+    "criticalOnTimePct": 96,
+    "excursions": 11
+  },
+  {
+    "month": "2026-10",
+    "avgFillManualPct": 60.3,
+    "avgFillOptimizedPct": 83.1,
+    "trucksSaved": 50,
+    "freightSavedInr": 835800,
+    "co2AvoidedKg": 16301,
+    "coldChainCompliancePct": 96.5,
+    "otifPct": 92.2,
+    "criticalOnTimePct": 96.9,
+    "excursions": 6
+  },
+  {
+    "month": "2026-11",
+    "avgFillManualPct": 54.6,
+    "avgFillOptimizedPct": 80.2,
+    "trucksSaved": 51,
+    "freightSavedInr": 931188,
+    "co2AvoidedKg": 14526,
+    "coldChainCompliancePct": 98.1,
+    "otifPct": 93,
+    "criticalOnTimePct": 97.4,
+    "excursions": 7
+  },
+  {
+    "month": "2026-12",
+    "avgFillManualPct": 54.5,
+    "avgFillOptimizedPct": 79.3,
+    "trucksSaved": 54,
+    "freightSavedInr": 880718,
+    "co2AvoidedKg": 17094,
+    "coldChainCompliancePct": 98.3,
+    "otifPct": 94.7,
+    "criticalOnTimePct": 98.5,
+    "excursions": 6
+  }
+]

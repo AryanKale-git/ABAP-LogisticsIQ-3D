@@ -1,0 +1,170 @@
+[
+  {
+    "id": "GENERAL",
+    "label": "General",
+    "description": "FMCG and general cargo: pallets and cartons, maximise fill.",
+    "defaultVehicleId": "TRUCK_32FT",
+    "defaultTempClass": "AMBIENT",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "fragile"
+    ],
+    "businessRules": [
+      "Heavy pallets on the floor, light cartons on top",
+      "At least 75% of each base must be supported",
+      "Keep the centre of gravity between the axles"
+    ]
+  },
+  {
+    "id": "ECOMMERCE_MULTIDROP",
+    "label": "E-commerce multi-drop",
+    "description": "Many small parcels for several stops on one route.",
+    "defaultVehicleId": "TRUCK_19FT",
+    "defaultTempClass": "AMBIENT",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "fragile",
+      "multiDropLifo"
+    ],
+    "businessRules": [
+      "Last-in, first-out: stop 1 nearest the doors",
+      "No re-handling of other stops at each drop",
+      "Fragile parcels never under heavy ones"
+    ]
+  },
+  {
+    "id": "PHARMA",
+    "label": "Pharma & medical",
+    "description": "GDP-controlled medicines at CRT or 2–8 °C.",
+    "defaultVehicleId": "REEFER_32FT",
+    "defaultTempClass": "REFRIGERATED",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "fragile",
+      "temperature",
+      "reeferAirflow"
+    ],
+    "businessRules": [
+      "Pre-cool the vehicle before loading",
+      "Keep the max load line and air gaps clear",
+      "Data logger active, seal number recorded"
+    ]
+  },
+  {
+    "id": "CRITICAL_MEDICAL",
+    "label": "Critical medical (green corridor)",
+    "description": "Organs, blood, emergency drugs and oxygen. Time beats cost.",
+    "defaultVehicleId": "VAN",
+    "defaultTempClass": "REFRIGERATED",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "fragile",
+      "temperature",
+      "hazmatSegregation",
+      "criticalNearDoor"
+    ],
+    "businessRules": [
+      "Critical items nearest the doors for fastest hand-over",
+      "Oxygen cylinders upright and secured (UN 2.2)",
+      "Validated transport box at the correct temperature"
+    ]
+  },
+  {
+    "id": "COLD_CHAIN_FOOD",
+    "label": "Cold chain food",
+    "description": "Chilled and frozen food, often multi-temperature.",
+    "defaultVehicleId": "MULTI_TEMP_TRAILER",
+    "defaultTempClass": "CHILLED_FOOD",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "temperature",
+      "reeferAirflow"
+    ],
+    "businessRules": [
+      "Frozen, chilled and ambient only in their own compartment",
+      "Bulkheads between incompatible classes",
+      "Never block floor airflow channels"
+    ]
+  },
+  {
+    "id": "FRAGILE_HIGH_VALUE",
+    "label": "Fragile / high value",
+    "description": "Electronics and glassware: protect, do not crush.",
+    "defaultVehicleId": "TRUCK_24FT",
+    "defaultTempClass": "AMBIENT",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "fragile"
+    ],
+    "businessRules": [
+      "Nothing on top of fragile items",
+      "This-side-up respected for every carton",
+      "Crush limits checked for every stack"
+    ]
+  },
+  {
+    "id": "HAZMAT",
+    "label": "Hazmat",
+    "description": "Dangerous goods with simplified segregation rules.",
+    "defaultVehicleId": "TRUCK_32FT",
+    "defaultTempClass": "AMBIENT",
+    "rules": [
+      "bounds",
+      "noOverlap",
+      "support",
+      "orientation",
+      "payload",
+      "crushLimit",
+      "heavyBottom",
+      "axleLoad",
+      "hazmatSegregation"
+    ],
+    "businessRules": [
+      "Flammables (3) kept apart from oxidisers (5.1)",
+      "Gas cylinders upright and secured",
+      "Toxic substances never with foodstuffs"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {execute,validate} from '../../server/abap.mjs';
+for(const [operation,inputs,expected] of [['stock_value',{quantity:20,price_cents:150},3000],['needs_reorder',{stock:10,reorder_point:10},true],['can_issue',{stock:10,issue_qty:11},false],['cargo_ok',{weight:100,capacity:99},false],['temperature_ok',{reading:-20,minimum:-30,maximum:-10},true],['storage_ok',{used:80,incoming:20,capacity:100},true],['replenishment',{stock:120,target:100},0]]) test(operation,async()=>assert.equal((await execute({operation,inputs})).result,expected));
+test('invalid inputs',()=>assert.throws(()=>validate({operation:'stock_value',inputs:{quantity:1000000,price_cents:1000000}})));

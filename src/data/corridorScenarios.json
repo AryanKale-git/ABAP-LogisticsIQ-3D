@@ -1,0 +1,35 @@
+[
+  {
+    "id": "chennai-heart",
+    "name": "Heart transfer, Chennai",
+    "city": "Chennai",
+    "cargo": "HEART",
+    "originHospital": "Marina Multispeciality Hospital",
+    "destinationHospital": "Guindy Heart Institute",
+    "routeFile": "chennai-heart.geojson",
+    "distanceKm": 11.4,
+    "tempClass": "REFRIGERATED"
+  },
+  {
+    "id": "pune-liver",
+    "name": "Liver transfer, Pune",
+    "city": "Pune",
+    "cargo": "LIVER",
+    "originHospital": "Deccan General Hospital",
+    "destinationHospital": "Hadapsar Transplant Centre",
+    "routeFile": "pune-liver.geojson",
+    "distanceKm": 12.1,
+    "tempClass": "REFRIGERATED"
+  },
+  {
+    "id": "delhi-blood",
+    "name": "Emergency blood units, Delhi NCR",
+    "city": "Delhi NCR",
+    "cargo": "BLOOD_UNITS",
+    "originHospital": "Central Blood Bank, Connaught Place",
+    "destinationHospital": "Gurugram Trauma Centre",
+    "routeFile": "delhi-blood.geojson",
+    "distanceKm": 31,
+    "tempClass": "REFRIGERATED"
+  }
+]

@@ -1,0 +1,6 @@
+dist
+node_modules
+src/data/*.json
+src/data/routes
+package-lock.json
+LoadLens_3D_Claude_Code_Build_Prompt.md

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0f14" />
+    <meta
+      name="description"
+      content="LoadLens 3D: smart 3D load planning, cold chain, green corridor and inventory. Runs fully in the browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="LoadLens 3D" />
+    <meta
+      property="og:description"
+      content="Smart 3D load planning, cold chain, green corridor and inventory, in the browser. Developed by ARYAN KALE."
+    />
+    <!-- Social sites need an absolute URL: replace with https://<your-domain>/og-image.png after deploying. -->
+    <meta property="og:image" content="%BASE_URL%og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="author" content="ARYAN KALE" />
+    <title>LoadLens 3D</title>
+    <script>
+      // GitHub Pages SPA fallback: restore the path saved by public/404.html.
+      (function () {
+        var redirect = sessionStorage.getItem('spa-redirect');
+        if (redirect) {
+          sessionStorage.removeItem('spa-redirect');
+          history.replaceState(null, '', redirect);
+        }
+        // Apply the saved theme before first paint to avoid a flash.
+        try {
+          var raw = localStorage.getItem('loadlens-store');
+          var theme = raw ? JSON.parse(raw).state.settings.theme : 'dark';
+          if (theme === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
