@@ -14,3 +14,5 @@ Thumbs.db
 .claude/settings.local.json
 
 build/abap-js/
+
+.vercel
