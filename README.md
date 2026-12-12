@@ -5,7 +5,7 @@
 [![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2cc3b5)](.github/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2cc3b5)](LICENSE)
 
-**Portfolio:** [Aryan Kale](https://github.com/AryanKale-git) · Original upstream demo: https://loadlens-3d-site.vercel.app/
+**Portfolio:** [Aryan Kale](https://github.com/AryanKale-git) · Original upstream demo:https://abap-logistics-iq-3-d.vercel.app
 
 ABAP extension: see [setup guide](docs/abap-integration.md).
 
